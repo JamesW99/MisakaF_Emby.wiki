@@ -1,6 +1,6 @@
 # Account register
 
-  一个简陋但实用的机器人脚本，并不会对代码逻辑进行解释，看得懂的看，看不懂的直接用。适配Emby4.7.0+版本，以前的版本需要将76行的9改为5
+  一个简陋但实用的机器人脚本，并不会对代码逻辑进行解释，看得懂的看，看不懂的直接用。Testing on Emby 4.7.0+，for previous versions, change number 9 in line 107 to 5.
 
 ## What this bot can do
 
