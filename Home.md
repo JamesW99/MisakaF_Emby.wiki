@@ -1,10 +1,10 @@
-# 账号注册
+# Account register
 
   一个简陋但实用的机器人脚本，并不会对代码逻辑进行解释，看得懂的看，看不懂的直接用。适配Emby4.7.0+版本，以前的版本需要将76行的9改为5
 
-## 功能简介
+## What this bot can do
 
-提供以下功能： 
+we provide following function： 
 
 开始对话
 指令帮助
@@ -14,7 +14,7 @@
 
 
 
-## 指令使用
+## Bot commend
 
 指令帮助：/help
 
@@ -30,7 +30,7 @@
 
 ## Installation
 
-1、将项目克隆到本地
+1、Clone the project
 
 ```
 git clone https://github.com/JamesW99/MisakaF_Emby.git && cd MisakaF_Emby/create && pip3 install -r requirements.txt
@@ -56,7 +56,7 @@ nohup python3 bot.py > runoob.log 2>&1 &
 
 
 
-## 数据存储
+## Data stored
 
 所有用户数据都保存在*/home/ubuntu/projects/MisakaF_Emby/create/accounts.txt*文件内，你可以在代码中自行更改文件保存位置。
 
@@ -67,6 +67,7 @@ nohup python3 bot.py > runoob.log 2>&1 &
 all invite code saved in */home/ubuntu/projects/MisakaF_Emby/create/invited.txt*
 
 data format:
+
 xxxxxxx
 
 xxxxxxxx
